@@ -1,5 +1,11 @@
 # Wallpapers
 
+## [aurora](aurora/README.md)
+
+<a href="aurora/aurora_pyramids.png"><img src="aurora/aurora_pyramids.png" width="400" alt="aurora_pyramids"></a>
+
+<a href="aurora/aurora_snowy_road.jpg"><img src="aurora/aurora_snowy_road.jpg" width="400" alt="aurora_snowy_road"></a>
+
 ## [bisbiswas](bisbiswas/README.md)
 
 <a href="bisbiswas/road_and_car.png"><img src="bisbiswas/road_and_car.png" width="400" alt="road_and_car"></a>
@@ -8,9 +14,9 @@
 
 ## [digital-art](digital-art/README.md)
 
-<a href="digital-art/aurora_pyramids.png"><img src="digital-art/aurora_pyramids.png" width="400" alt="aurora_pyramids"></a>
-
 <a href="digital-art/cosmic_horizon.jpg"><img src="digital-art/cosmic_horizon.jpg" width="400" alt="cosmic_horizon"></a>
+
+<a href="digital-art/emerald_cliff_castle.png"><img src="digital-art/emerald_cliff_castle.png" width="400" alt="emerald_cliff_castle"></a>
 
 ## [forest](forest/README.md)
 
@@ -26,15 +32,21 @@
 
 ## [landscape](landscape/README.md)
 
-<a href="landscape/alpine_valley_snowpeaks.jpg"><img src="landscape/alpine_valley_snowpeaks.jpg" width="400" alt="alpine_valley_snowpeaks"></a>
-
 <a href="landscape/autumn_lake_reflection.jpg"><img src="landscape/autumn_lake_reflection.jpg" width="400" alt="autumn_lake_reflection"></a>
+
+<a href="landscape/boat_on_calm_water.jpg"><img src="landscape/boat_on_calm_water.jpg" width="400" alt="boat_on_calm_water"></a>
+
+## [mountains](mountains/README.md)
+
+<a href="mountains/alpine_valley_snowpeaks.jpg"><img src="mountains/alpine_valley_snowpeaks.jpg" width="400" alt="alpine_valley_snowpeaks"></a>
+
+<a href="mountains/jagged_snow_peaks.jpg"><img src="mountains/jagged_snow_peaks.jpg" width="400" alt="jagged_snow_peaks"></a>
 
 ## [quotes](quotes/README.md)
 
-<a href="quotes/start_again.png"><img src="quotes/start_again.png" width="400" alt="start_again"></a>
+<a href="quotes/all_your_problems.jpg"><img src="quotes/all_your_problems.jpg" width="400" alt="all_your_problems"></a>
 
-<a href="quotes/zero_arithmetic.png"><img src="quotes/zero_arithmetic.png" width="400" alt="zero_arithmetic"></a>
+<a href="quotes/self_imposed_limits.jpg"><img src="quotes/self_imposed_limits.jpg" width="400" alt="self_imposed_limits"></a>
 
 ## [snow](snow/README.md)
 
