@@ -1,13 +1,13 @@
 # mountains
 
-<a href="alpine_valley_snowpeaks.jpg"><img src="alpine_valley_snowpeaks.jpg" alt="alpine_valley_snowpeaks"></a>
+[![](alpine_valley_snowpeaks.jpg)](alpine_valley_snowpeaks.jpg)
 
-<a href="jagged_snow_peaks.jpg"><img src="jagged_snow_peaks.jpg" alt="jagged_snow_peaks"></a>
+[![](jagged_snow_peaks.jpg)](jagged_snow_peaks.jpg)
 
-<a href="snow_peak_grey_sky.jpg"><img src="snow_peak_grey_sky.jpg" alt="snow_peak_grey_sky"></a>
+[![](snow_peak_grey_sky.jpg)](snow_peak_grey_sky.jpg)
 
-<a href="sunset_massif.jpg"><img src="sunset_massif.jpg" alt="sunset_massif"></a>
+[![](sunset_massif.jpg)](sunset_massif.jpg)
 
-<a href="torres_del_paine.jpg"><img src="torres_del_paine.jpg" alt="torres_del_paine"></a>
+[![](torres_del_paine.jpg)](torres_del_paine.jpg)
 
-<a href="yosemite_valley.jpg"><img src="yosemite_valley.jpg" alt="yosemite_valley"></a>
+[![](yosemite_valley.jpg)](yosemite_valley.jpg)

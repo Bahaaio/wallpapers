@@ -2,54 +2,54 @@
 
 ## [aurora](aurora/README.md)
 
-<a href="aurora/aurora_pyramids.png"><img src="aurora/aurora_pyramids.png" width="400" alt="aurora_pyramids"></a>
+[![](aurora/aurora_pyramids.png)](aurora/aurora_pyramids.png)
 
-<a href="aurora/aurora_snowy_road.jpg"><img src="aurora/aurora_snowy_road.jpg" width="400" alt="aurora_snowy_road"></a>
+[![](aurora/aurora_snowy_road.jpg)](aurora/aurora_snowy_road.jpg)
 
 ## [bisbiswas](bisbiswas/README.md)
 
-<a href="bisbiswas/road_and_car.png"><img src="bisbiswas/road_and_car.png" width="400" alt="road_and_car"></a>
+[![](bisbiswas/road_and_car.png)](bisbiswas/road_and_car.png)
 
-<a href="bisbiswas/road_and_house.jpg"><img src="bisbiswas/road_and_house.jpg" width="400" alt="road_and_house"></a>
+[![](bisbiswas/road_and_house.jpg)](bisbiswas/road_and_house.jpg)
 
 ## [digital-art](digital-art/README.md)
 
-<a href="digital-art/cosmic_horizon.jpg"><img src="digital-art/cosmic_horizon.jpg" width="400" alt="cosmic_horizon"></a>
+[![](digital-art/cosmic_horizon.jpg)](digital-art/cosmic_horizon.jpg)
 
-<a href="digital-art/emerald_cliff_castle.png"><img src="digital-art/emerald_cliff_castle.png" width="400" alt="emerald_cliff_castle"></a>
+[![](digital-art/emerald_cliff_castle.png)](digital-art/emerald_cliff_castle.png)
 
 ## [forest](forest/README.md)
 
-<a href="forest/bamboo_grove.jpg"><img src="forest/bamboo_grove.jpg" width="400" alt="bamboo_grove"></a>
+[![](forest/bamboo_grove.jpg)](forest/bamboo_grove.jpg)
 
-<a href="forest/foggy_spruce_forest.jpg"><img src="forest/foggy_spruce_forest.jpg" width="400" alt="foggy_spruce_forest"></a>
+[![](forest/foggy_spruce_forest.jpg)](forest/foggy_spruce_forest.jpg)
 
 ## [japan](japan/README.md)
 
-<a href="japan/japan_lush_house.png"><img src="japan/japan_lush_house.png" width="400" alt="japan_lush_house"></a>
+[![](japan/japan_lush_house.png)](japan/japan_lush_house.png)
 
-<a href="japan/japan_village_road.png"><img src="japan/japan_village_road.png" width="400" alt="japan_village_road"></a>
+[![](japan/japan_village_road.png)](japan/japan_village_road.png)
 
 ## [landscape](landscape/README.md)
 
-<a href="landscape/autumn_lake_reflection.jpg"><img src="landscape/autumn_lake_reflection.jpg" width="400" alt="autumn_lake_reflection"></a>
+[![](landscape/autumn_lake_reflection.jpg)](landscape/autumn_lake_reflection.jpg)
 
-<a href="landscape/boat_on_calm_water.jpg"><img src="landscape/boat_on_calm_water.jpg" width="400" alt="boat_on_calm_water"></a>
+[![](landscape/boat_on_calm_water.jpg)](landscape/boat_on_calm_water.jpg)
 
 ## [mountains](mountains/README.md)
 
-<a href="mountains/alpine_valley_snowpeaks.jpg"><img src="mountains/alpine_valley_snowpeaks.jpg" width="400" alt="alpine_valley_snowpeaks"></a>
+[![](mountains/alpine_valley_snowpeaks.jpg)](mountains/alpine_valley_snowpeaks.jpg)
 
-<a href="mountains/jagged_snow_peaks.jpg"><img src="mountains/jagged_snow_peaks.jpg" width="400" alt="jagged_snow_peaks"></a>
+[![](mountains/jagged_snow_peaks.jpg)](mountains/jagged_snow_peaks.jpg)
 
 ## [quotes](quotes/README.md)
 
-<a href="quotes/all_your_problems.jpg"><img src="quotes/all_your_problems.jpg" width="400" alt="all_your_problems"></a>
+[![](quotes/all_your_problems.jpg)](quotes/all_your_problems.jpg)
 
-<a href="quotes/self_imposed_limits.jpg"><img src="quotes/self_imposed_limits.jpg" width="400" alt="self_imposed_limits"></a>
+[![](quotes/self_imposed_limits.jpg)](quotes/self_imposed_limits.jpg)
 
 ## [snow](snow/README.md)
 
-<a href="snow/foggy_snow_ridge.jpg"><img src="snow/foggy_snow_ridge.jpg" width="400" alt="foggy_snow_ridge"></a>
+[![](snow/foggy_snow_ridge.jpg)](snow/foggy_snow_ridge.jpg)
 
-<a href="snow/overcast_snow_range.jpg"><img src="snow/overcast_snow_range.jpg" width="400" alt="overcast_snow_range"></a>
+[![](snow/overcast_snow_range.jpg)](snow/overcast_snow_range.jpg)

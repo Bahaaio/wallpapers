@@ -1,7 +1,7 @@
 # japan
 
-<a href="japan_lush_house.png"><img src="japan_lush_house.png" alt="japan_lush_house"></a>
+[![](japan_lush_house.png)](japan_lush_house.png)
 
-<a href="japan_village_road.png"><img src="japan_village_road.png" alt="japan_village_road"></a>
+[![](japan_village_road.png)](japan_village_road.png)
 
-<a href="mount_fuji.jpg"><img src="mount_fuji.jpg" alt="mount_fuji"></a>
+[![](mount_fuji.jpg)](mount_fuji.jpg)

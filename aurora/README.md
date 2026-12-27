@@ -1,9 +1,9 @@
 # aurora
 
-<a href="aurora_pyramids.png"><img src="aurora_pyramids.png" alt="aurora_pyramids"></a>
+[![](aurora_pyramids.png)](aurora_pyramids.png)
 
-<a href="aurora_snowy_road.jpg"><img src="aurora_snowy_road.jpg" alt="aurora_snowy_road"></a>
+[![](aurora_snowy_road.jpg)](aurora_snowy_road.jpg)
 
-<a href="dark_aurora.png"><img src="dark_aurora.png" alt="dark_aurora"></a>
+[![](dark_aurora.png)](dark_aurora.png)
 
-<a href="minecraft_aurora.png"><img src="minecraft_aurora.png" alt="minecraft_aurora"></a>
+[![](minecraft_aurora.png)](minecraft_aurora.png)

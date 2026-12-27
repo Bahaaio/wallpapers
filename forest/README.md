@@ -1,11 +1,11 @@
 # forest
 
-<a href="bamboo_grove.jpg"><img src="bamboo_grove.jpg" alt="bamboo_grove"></a>
+[![](bamboo_grove.jpg)](bamboo_grove.jpg)
 
-<a href="foggy_spruce_forest.jpg"><img src="foggy_spruce_forest.jpg" alt="foggy_spruce_forest"></a>
+[![](foggy_spruce_forest.jpg)](foggy_spruce_forest.jpg)
 
-<a href="house_in_woods.png"><img src="house_in_woods.png" alt="house_in_woods"></a>
+[![](house_in_woods.png)](house_in_woods.png)
 
-<a href="misty_forest_hills.jpg"><img src="misty_forest_hills.jpg" alt="misty_forest_hills"></a>
+[![](misty_forest_hills.jpg)](misty_forest_hills.jpg)
 
-<a href="misty_pine_forest.jpg"><img src="misty_pine_forest.jpg" alt="misty_pine_forest"></a>
+[![](misty_pine_forest.jpg)](misty_pine_forest.jpg)
