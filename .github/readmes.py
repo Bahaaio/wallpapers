@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 
+import subprocess
 import urllib.parse
 from pathlib import Path
 
@@ -12,30 +13,35 @@ def url(path: str) -> str:
     return urllib.parse.quote(path)
 
 
-def images(folder: Path) -> list[Path]:
-    return sorted(
-        (p for p in folder.iterdir() if p.is_file() and p.suffix.lower() in EXTENSIONS),
-        key=lambda p: p.name,
-    )
-
-
 def get_categories() -> list[tuple[Path, list[Path]]]:
-    categories: list[tuple[Path, list[Path]]] = []
+    output = subprocess.check_output(
+        ["git", "ls-tree", "-r", "--name-only", "-z", "HEAD"], cwd=ROOT
+    )
+    files_by_category: dict[Path, list[Path]] = {}
 
-    for folder in sorted(ROOT.iterdir(), key=lambda p: p.name):
-        if not folder.is_dir() or folder.name.startswith("."):
+    for name in output.decode().split("\0"):
+        if not name:
             continue
 
-        files = images(folder)
-        if files:
-            categories.append((folder, files))
+        path = Path(name)
+        if len(path.parts) != 2 or path.parts[0].startswith("."):
+            continue
+        if path.suffix.lower() not in EXTENSIONS:
+            continue
 
-    return categories
+        category, file = path.parts
+        files_by_category.setdefault(Path(category), []).append(Path(file))
+
+    return [
+        (category, sorted(files, key=lambda p: p.name))
+        for category, files in sorted(files_by_category.items())
+    ]
 
 
 def write(path: Path, content: str) -> None:
     if path.exists() and path.read_text() == content:
         return
+    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(content)
 
 
@@ -68,7 +74,7 @@ def main() -> None:
     categories = get_categories()
 
     for category, files in categories:
-        write(category / "README.md", category_readme(category, files))
+        write(ROOT / category / "README.md", category_readme(category, files))
 
     write(ROOT / "README.md", root_readme(categories))
 
