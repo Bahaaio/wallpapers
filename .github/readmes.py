@@ -1,11 +1,9 @@
 #!/usr/bin/env python3
 
-import html
 import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-IMAGE_WIDTH = 400
 ROOT_PREVIEW_COUNT = 2
 EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp", ".gif"}
 
@@ -41,19 +39,15 @@ def write(path: Path, content: str) -> None:
     path.write_text(content)
 
 
-def image_tag(src: str, alt: str, width: int | None = None) -> str:
-    alt = html.escape(alt, quote=True)
-    width_attr = f' width="{width}"' if width else ""
-    return f'<img src="{src}"{width_attr} alt="{alt}">'
+def image_link(src: str) -> str:
+    return f"[![]({src})]({src})"
 
 
 def category_readme(category: Path, files: list[Path]) -> str:
     lines = [f"# {category.name}", ""]
 
     for file in files:
-        src = url(file.name)
-        tag = image_tag(src, file.stem)
-        lines += [f'<a href="{src}">{tag}</a>', ""]
+        lines += [image_link(url(file.name)), ""]
 
     return "\n".join(lines)
 
@@ -65,9 +59,7 @@ def root_readme(categories: list[tuple[Path, list[Path]]]) -> str:
         lines += [f"## [{category.name}]({url(category.name)}/README.md)", ""]
 
         for file in files[:ROOT_PREVIEW_COUNT]:
-            src = url(f"{category.name}/{file.name}")
-            tag = image_tag(src, file.stem, IMAGE_WIDTH)
-            lines += [f'<a href="{src}">{tag}</a>', ""]
+            lines += [image_link(url(f"{category.name}/{file.name}")), ""]
 
     return "\n".join(lines)
 
