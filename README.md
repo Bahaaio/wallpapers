@@ -8,9 +8,9 @@
 
 ## [bisbiswas](bisbiswas/README.md)
 
-[![](bisbiswas/road_and_car.png)](bisbiswas/road_and_car.png)
+[![](bisbiswas/golden_clouds.jpg)](bisbiswas/golden_clouds.jpg)
 
-[![](bisbiswas/road_and_house.jpg)](bisbiswas/road_and_house.jpg)
+[![](bisbiswas/lake_and_camp.jpg)](bisbiswas/lake_and_camp.jpg)
 
 ## [digital-art](digital-art/README.md)
 
